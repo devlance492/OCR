@@ -1,0 +1,13 @@
+Recommended Hardware Specifications for COMSYS HACKATHON 7 Solution Replication:
+
+1. Training Environment (Detector & Recognizer):
+- GPU: 1x or 2x NVIDIA Tesla T4 (or better, e.g., A100 / RTX 3090 / RTX 4090)
+- VRAM: 16 GB minimum recommended (especially for TrOCR fine-tuning)
+- CPU: 4+ physical cores (e.g., Intel Xeon / Core i7, AMD Ryzen 7)
+- System Memory (RAM): 16 GB minimum (32 GB recommended)
+- Disk Space: 10 GB free space for datasets, checkpoints, and weights
+
+2. Inference Environment:
+- GPU: NVIDIA GPU with CUDA support is heavily recommended to complete full page inference in a reasonable time frame.
+- CPU Fallback: Supported. However, running inference on CPU for large datasets is significantly slower due to the sequence generation latency of TrOCR.
+- Expected Inference Runtime on Kaggle (T4 GPU): ~1-2 minutes per page (depending on the number of detected characters).

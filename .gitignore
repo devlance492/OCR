@@ -1,0 +1,25 @@
+# Byte-compiled / Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints
+.ipython/
+
+# Datasets and local data
+data/
+yolo_dataset/
+crops/
+recognizer_data/
+logs/
+*.zip
+*.csv
+
+# Model weights (uncomment if you do not want to push weights to GitHub)
+# models/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
