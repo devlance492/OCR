@@ -66,14 +66,16 @@ Set up your virtual environment and install the required dependencies:
 pip install -r requirements.txt
 ```
 
-### Step 2: Download & Setup Pre-trained Model Weights
-Create a directory named `models/` at the root of the project:
-```bash
-mkdir models
-```
-The pre-trained weights are **already included** inside the `models/` folder:
-- **YOLO Detector**: Located at `models/yolo_best.pt`
-- **Fine-tuned TrOCR**: Folder located at `models/trocr_best/` (containing config, tokenizer, and weights)
+### Step 2: Setup Pre-trained Model Weights
+Since the model weights are large (>1.4 GB), they are ignored in this Git repository. To run inference:
+1. Create a directory named `models/` at the root of the project:
+   ```bash
+   mkdir models
+   ```
+2. Place your trained weights inside the `models/` folder:
+   - **YOLO Detector**: Place the YOLO model weights at `models/yolo_best.pt`.
+   - **Fine-tuned TrOCR**: Place the fine-tuned TrOCR directory at `models/trocr_best/` (must contain `config.json`, `model.safetensors`, tokenizer files, etc.).
+   *(Alternatively, if reproducing, follow the training instructions in Section 6 to generate these files.)*
 
 
 ### Step 3: Run Inference

@@ -1,4 +1,4 @@
-Recommended Hardware Specifications for COMSYS HACKATHON 7 Solution Replication:
+Recommended Hardware Specifications for Handwriting OCR Project Solution Replication:
 
 1. Training Environment (Detector & Recognizer):
 - GPU: 1x or 2x NVIDIA Tesla T4 (or better, e.g., A100 / RTX 3090 / RTX 4090)

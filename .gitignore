@@ -14,8 +14,8 @@ logs/
 *.zip
 *.csv
 
-# Model weights (uncomment if you do not want to push weights to GitHub)
-# models/
+# Model weights (ignored to keep the repository lightweight)
+models/
 
 # Environments
 .env
@@ -23,3 +23,11 @@ logs/
 env/
 venv/
 ENV/
+
+# Node dependencies
+node_modules/
+
+# Generated outputs
+*.pdf
+*.pptx
+
